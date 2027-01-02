@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Tool gom đơn
 // @namespace    dld.smart.orders
-// @version      2.1.45.2
+// @version      2.1.45.3
 // @downloadURL  https://raw.githubusercontent.com/duynghiemqt-source/tool-gom-don/main/Tool-gom-don.user.js
 // @updateURL    https://raw.githubusercontent.com/duynghiemqt-source/tool-gom-don/main/Tool-gom-don.user.js
 // @description  Quản lý giao dịch, nhật ký, gom đơn thông minh, cộng/trừ phí.
